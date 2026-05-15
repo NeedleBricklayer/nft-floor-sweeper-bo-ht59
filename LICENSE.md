@@ -1,4 +1,4 @@
-# 
+# quantitative NFT Rarity Sniper for nft floor sweeper bot | simulation-mode & snipe-list-management offers the most advanced nft floor sweeper bot, with simulation-mode and
 
 
 
